@@ -4,7 +4,7 @@
 [![Language](https://img.shields.io/badge/Language-English%20%7C%20Japanese-blue)](docs/)
 
 <p align="center">
-  <img src="./assets/cover_design.png" width="70%">
+  <img src="./assets/cover_design.png" width="90%">
 </p>
 
 <p align="center">
